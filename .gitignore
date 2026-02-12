@@ -5,9 +5,15 @@ __pycache__/
 *.pyd
 .venv/
 
+# IDE
+.idea/
+
 # Dataset
 data/
 *.csv
+
+# Model files
+*.pkl
 
 # OS files
 .DS_Store
